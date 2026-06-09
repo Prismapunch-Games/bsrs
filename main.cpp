@@ -4,22 +4,17 @@
 #include <thread>
 #include "sdk/public/steam/steam_gameserver.h"
 #include <winsock.h>
+#include "ServerMain.h"
 
 
 using namespace std;
 
 
 
-class Server {
-
-    
-};
-
-
 
 int main() {
 
-    Server* s = new Server();
+    ServerMain* s = new ServerMain();
     message m;
     m.printMessage();
 
